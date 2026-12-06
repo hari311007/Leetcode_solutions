@@ -1,28 +1,24 @@
 class Solution(object):
     def trap(self, height):
          n=len(height)
-         prefix=[0]*n
-         suffix=[0]*n
-         prefix_max=-1
-         prefix[0]=0
-         suffix[n-1]=0
-         for i in range(1,n):
-            if(height[i-1]>prefix_max):
-                prefix_max=height[i-1]
-                prefix[i]=height[i-1]
+         left=0
+         right=n-1
+         left_max=0
+         right_max=0
+         water=0
+         while left<right:
+            if height[left]<=height[right]: #just like the min which we r gonna use
+                  if(height[left]>left_max):#finding left_max
+                     left_max=height[left]
+                  else:
+                     water+=left_max-height[left]
+                  left+=1
             else:
-                prefix[i]=prefix_max
-         suffix_max=-1
-         for i in range(n-2,-1,-1):
-            if(height[i+1]>suffix_max):
-                suffix_max=height[i+1]
-                suffix[i]=height[i+1]
-            else:
-                suffix[i]=suffix_max
-         total=0
-         for i in range(0,n):
-            trapped=min(prefix[i],suffix[i])
-            if trapped>height[i]:
-                total+=trapped-height[i]
-         return total   
-        
+                 if(height[right]>right_max):
+                     right_max=height[right]
+                 else:
+                    water+=right_max-height[right]
+                 right-=1
+         return water
+
+                  
