@@ -69,6 +69,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0015-3sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0018-4sum/) | Medium |
 | [0036-valid-sudoku](https://github.com/hari311007/Leetcode_solutions/tree/main/0036-valid-sudoku/) | Medium |
+| [0042-trapping-rain-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/hari311007/Leetcode_solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hari311007/Leetcode_solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/hari311007/Leetcode_solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -81,6 +82,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0011-container-with-most-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0018-4sum/) | Medium |
+| [0042-trapping-rain-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0125-valid-palindrome](https://github.com/hari311007/Leetcode_solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hari311007/Leetcode_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Greedy
@@ -129,5 +131,14 @@ I'm continuously updating this repository as I solve more problems and explore n
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hari311007/Leetcode_solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0042-trapping-rain-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 <!---LeetCode Topics End-->
