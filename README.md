@@ -64,6 +64,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0015-3sum/) | Medium |
 | [0036-valid-sudoku](https://github.com/hari311007/Leetcode_solutions/tree/main/0036-valid-sudoku/) | Medium |
@@ -95,6 +96,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0001-two-sum/) | Easy |
 | [0036-valid-sudoku](https://github.com/hari311007/Leetcode_solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/hari311007/Leetcode_solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 ## Union-Find
