@@ -71,6 +71,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0036-valid-sudoku](https://github.com/hari311007/Leetcode_solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/hari311007/Leetcode_solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hari311007/Leetcode_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0217-contains-duplicate](https://github.com/hari311007/Leetcode_solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -88,6 +89,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | ------- | ------- |
 | [0015-3sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0018-4sum/) | Medium |
+| [0217-contains-duplicate](https://github.com/hari311007/Leetcode_solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -102,6 +104,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0001-two-sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0001-two-sum/) | Easy |
 | [0036-valid-sudoku](https://github.com/hari311007/Leetcode_solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/hari311007/Leetcode_solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0217-contains-duplicate](https://github.com/hari311007/Leetcode_solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
