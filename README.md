@@ -73,6 +73,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0128-longest-consecutive-sequence](https://github.com/hari311007/Leetcode_solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hari311007/Leetcode_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0217-contains-duplicate](https://github.com/hari311007/Leetcode_solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0238-product-of-array-except-self](https://github.com/hari311007/Leetcode_solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -120,4 +121,8 @@ I'm continuously updating this repository as I solve more problems and explore n
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0036-valid-sudoku](https://github.com/hari311007/Leetcode_solutions/tree/main/0036-valid-sudoku/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/hari311007/Leetcode_solutions/tree/main/0238-product-of-array-except-self/) | Medium |
 <!---LeetCode Topics End-->
