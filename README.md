@@ -67,6 +67,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0001-two-sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0018-4sum/) | Medium |
 | [0036-valid-sudoku](https://github.com/hari311007/Leetcode_solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/hari311007/Leetcode_solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hari311007/Leetcode_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -75,6 +76,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0018-4sum/) | Medium |
 | [0125-valid-palindrome](https://github.com/hari311007/Leetcode_solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hari311007/Leetcode_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Greedy
@@ -85,6 +87,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0015-3sum/) | Medium |
+| [0018-4sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0018-4sum/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
