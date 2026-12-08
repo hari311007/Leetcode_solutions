@@ -1,22 +1,25 @@
+import collections
 class Solution(object):
     def checkInclusion(self, s1, s2):
         if len(s1)>len(s2):
             return False
-        count1=[0]*26
-        count2=[0]*26
-        for i in range(len(s1)):
-            count1[ord(s1[i])-ord('a')]+=1
-            count2[ord(s2[i])-ord('a')]+=1
-
-
-        if count1==count2:
+        hash_map1=collections.defaultdict(int)
+        hash_map2=collections.defaultdict(int)
+        for i in range(len(s1)):  #calculates the first window
+            hash_map1[s1[i]]+=1
+            hash_map2[s2[i]]+=1
+        if hash_map1==hash_map2:
             return True
         left=0
         for right in range(len(s1),len(s2)):
-            count2[ord(s2[right])-ord('a')]+=1
-            count2[ord(s2[left])-ord('a')]-=1
+            hash_map2[s2[right]]+=1
+            hash_map2[s2[left]]-=1
+            if  hash_map2[s2[left]]==0:
+                del hash_map2[s2[left]]
             left+=1
-            if count1==count2:
-                return True
-        return False        
-        
+            if hash_map2==hash_map1:
+                return  True
+        return False
+
+
+
