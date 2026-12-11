@@ -148,6 +148,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/hari311007/Leetcode_solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0155-min-stack](https://github.com/hari311007/Leetcode_solutions/tree/main/0155-min-stack/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -163,4 +164,8 @@ I'm continuously updating this repository as I solve more problems and explore n
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/hari311007/Leetcode_solutions/tree/main/0020-valid-parentheses/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0155-min-stack](https://github.com/hari311007/Leetcode_solutions/tree/main/0155-min-stack/) | Medium |
 <!---LeetCode Topics End-->
