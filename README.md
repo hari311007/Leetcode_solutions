@@ -71,6 +71,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0036-valid-sudoku](https://github.com/hari311007/Leetcode_solutions/tree/main/0036-valid-sudoku/) | Medium |
 | [0042-trapping-rain-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/hari311007/Leetcode_solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0084-largest-rectangle-in-histogram](https://github.com/hari311007/Leetcode_solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hari311007/Leetcode_solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/hari311007/Leetcode_solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hari311007/Leetcode_solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
@@ -153,6 +154,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/hari311007/Leetcode_solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0084-largest-rectangle-in-histogram](https://github.com/hari311007/Leetcode_solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hari311007/Leetcode_solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/hari311007/Leetcode_solutions/tree/main/0155-min-stack/) | Medium |
 | [0739-daily-temperatures](https://github.com/hari311007/Leetcode_solutions/tree/main/0739-daily-temperatures/) | Medium |
@@ -161,6 +163,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
+| [0084-largest-rectangle-in-histogram](https://github.com/hari311007/Leetcode_solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0739-daily-temperatures](https://github.com/hari311007/Leetcode_solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/hari311007/Leetcode_solutions/tree/main/0853-car-fleet/) | Medium |
 ## Sliding Window
@@ -194,6 +197,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/hari311007/Leetcode_solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0239-sliding-window-maximum](https://github.com/hari311007/Leetcode_solutions/tree/main/0239-sliding-window-maximum/) | Hard |
 ## Math
 | Problem Name | Difficulty |
