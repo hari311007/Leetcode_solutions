@@ -114,6 +114,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/hari311007/Leetcode_solutions/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/hari311007/Leetcode_solutions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hari311007/Leetcode_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/hari311007/Leetcode_solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -125,6 +126,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0242-valid-anagram](https://github.com/hari311007/Leetcode_solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/hari311007/Leetcode_solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/hari311007/Leetcode_solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/hari311007/Leetcode_solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -138,6 +140,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0242-valid-anagram](https://github.com/hari311007/Leetcode_solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/hari311007/Leetcode_solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/hari311007/Leetcode_solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/hari311007/Leetcode_solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -188,6 +191,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/hari311007/Leetcode_solutions/tree/main/0155-min-stack/) | Medium |
+| [0981-time-based-key-value-store](https://github.com/hari311007/Leetcode_solutions/tree/main/0981-time-based-key-value-store/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
