@@ -93,6 +93,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0018-4sum](https://github.com/hari311007/Leetcode_solutions/tree/main/0018-4sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/hari311007/Leetcode_solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0125-valid-palindrome](https://github.com/hari311007/Leetcode_solutions/tree/main/0125-valid-palindrome/) | Easy |
+| [0141-linked-list-cycle](https://github.com/hari311007/Leetcode_solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/hari311007/Leetcode_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0567-permutation-in-string](https://github.com/hari311007/Leetcode_solutions/tree/main/0567-permutation-in-string/) | Medium |
 ## Greedy
@@ -138,6 +139,7 @@ I'm continuously updating this repository as I solve more problems and explore n
 | [0049-group-anagrams](https://github.com/hari311007/Leetcode_solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0076-minimum-window-substring](https://github.com/hari311007/Leetcode_solutions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/hari311007/Leetcode_solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0141-linked-list-cycle](https://github.com/hari311007/Leetcode_solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0217-contains-duplicate](https://github.com/hari311007/Leetcode_solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/hari311007/Leetcode_solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/hari311007/Leetcode_solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -223,10 +225,15 @@ I'm continuously updating this repository as I solve more problems and explore n
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/hari311007/Leetcode_solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0141-linked-list-cycle](https://github.com/hari311007/Leetcode_solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0206-reverse-linked-list](https://github.com/hari311007/Leetcode_solutions/tree/main/0206-reverse-linked-list/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/hari311007/Leetcode_solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/hari311007/Leetcode_solutions/tree/main/0206-reverse-linked-list/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/hari311007/Leetcode_solutions/tree/main/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
